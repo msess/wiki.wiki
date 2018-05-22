@@ -1,0 +1,17 @@
+# Domain
+
+Maintaining control of the domain is absolutely crucial so that we get emails and our website stays up.
+
+I have chosen gandi.net because:
+
+* It is very trustworthy - if we go with someone super cheap just because they give unlimited emails, we may end up losing our domain.
+* It's very easy to contact support if do lose our login for whatever reason
+
+
+## ACTION REQUIRED: New VP comms
+
+When a new VPcomms is initiated, we must pay for the domain (it costs $18 per year) and the new VPcomms MUST be given access to the gandi organization so that he may pay, update the emails, and update the website (should it change).
+
+See:
+https://news.gandi.net/en/2017/06/gandiv5-organizations-and-teams/
+https://doc.gandi.net/en/organization/teams
