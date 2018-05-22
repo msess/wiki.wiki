@@ -2,11 +2,12 @@
 
 Maintaining control of the domain is absolutely crucial so that we get emails and our website stays up.
 
+**NOTE: If we do not pay 18$ for the year, we will lose our emails and our domain. Emails will not reach us.**
+
 I have chosen gandi.net because:
 
 * It is very trustworthy - if we go with someone super cheap just because they give unlimited emails, we may end up losing our domain.
 * It's very easy to contact support if do lose our login for whatever reason
-
 
 ## ACTION REQUIRED: New VP comms
 
