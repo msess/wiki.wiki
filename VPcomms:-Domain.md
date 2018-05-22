@@ -14,7 +14,7 @@ I have chosen gandi.net because:
 
 We are allowed two mailboxes (emails we can send as and receive from) and unlimited forwarding emails (emails we can recieve from but not send as). The forwarding emails must be updated so that the new exec team's sfu emails are forwarded to (use: https://admin.gandi.net/?locale=en). The two mailboxes (vpcomms@msess.ca and president@msess.ca) MUST have their passwords reset (use: https://admin.gandi.net/?locale=en).
 
-To log into vpcomms@msess.ca or president@msess.ca go to: webmail.msess.ca
+To log into vpcomms@msess.ca or president@msess.ca go to: [webmail.msess.ca](webmail.msess.ca)
 
 ## ACTION REQUIRED: New VP comms
 
