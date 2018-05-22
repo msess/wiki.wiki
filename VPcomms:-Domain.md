@@ -15,3 +15,5 @@ When a new VPcomms is initiated, we must pay for the domain (it costs $18 per ye
 See:
 https://news.gandi.net/en/2017/06/gandiv5-organizations-and-teams/
 https://doc.gandi.net/en/organization/teams
+
+If you need help. Email anjan@momi.ca
