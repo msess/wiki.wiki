@@ -9,6 +9,8 @@ I have chosen gandi.net because:
 * It is very trustworthy - if we go with someone super cheap just because they give unlimited emails, we may end up losing our domain.
 * It's very easy to contact support if do lose our login for whatever reason
 * Their webgui is fast and intuitive
+* easy hosting with github pages
+* free ssl certificates
 
 ## Emails
 
